@@ -28,7 +28,7 @@ include ../../make-rules/shared-macros.mk
 
 
 COMPONENT_NAME=         bacula
-COMPONENT_VERSION=      9.6.2
+COMPONENT_VERSION=      9.6.3
 COMPONENT_SRC=          $(COMPONENT_NAME)-$(COMPONENT_VERSION)
 IPS_COMPONENT_VERSION=  $(COMPONENT_VERSION)
 BUILD_VERSION=          1

@@ -40,7 +40,7 @@ set name=org.opensolaris.consolidation value=$(CONSOLIDATION)
 dir  path=mangled
 dir  path=usr/bacula
 dir  path=usr/bacula/doc
-file path=usr/bacula/doc/ChangeLog
+file path=usr/bacula/doc/Change
 file path=usr/bacula/doc/INSTALL
 file path=usr/bacula/doc/LICENSE
 file path=usr/bacula/doc/LICENSE-FAQ
